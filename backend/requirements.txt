@@ -1,0 +1,1 @@
+pip install flask flask-pymongo flask-cors flask-jwt-extended bcrypt python-dotenv pandas scikit-learn requests
